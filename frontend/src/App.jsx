@@ -15,7 +15,7 @@ function App() {
 
   // Get food items from MongoDB through backend
   useEffect(() => {
-    fetch("https://food-ordering-backend-zi9q.onrender.com/api/foods")
+    fetch("https://food-ordering-backend-zi9q.onrender.com/api/orders")
       .then((res) => {
         if (!res.ok) throw new Error("Unable to load food items");
         return res.json();
